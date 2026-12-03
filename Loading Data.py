@@ -1,3 +1,6 @@
+import csv
+
 def load_data(filename):
     file = open(filename, 'r')
-    return file.read()
+    reader = csv.reader(file)
+    return reader
