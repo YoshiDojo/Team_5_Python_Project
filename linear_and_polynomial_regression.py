@@ -144,10 +144,6 @@ def plot_data(data, linear_model, poly_model, poly_features):
     plt.grid(True)
     plt.show()
 
-linear_model, poly_model, poly = model_data(data)
-
-plot_data(data, linear_model, poly_model, poly)
-
 
 
 
