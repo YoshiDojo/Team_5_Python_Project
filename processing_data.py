@@ -28,4 +28,3 @@ def process_data(filename): # Defines data processing function with filename var
         return "The file", "does not", "exist."
 
 depth, temp, salinity = process_data('C:\\Users\\antho\\PycharmProjects\\final_project_data\\readable_data.csv') # Assigns proper variable names to list and prints them
-print(depth, temp, salinity)
