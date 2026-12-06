@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4847e33d-f47b-462b-a328-95d7f1ea056f" name="Changes" comment="Added comments, try/except toggle, and tests for functionality" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="feature/save_data_and_main_function" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;YoshiDojo&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/YoshiDojo/Team_5_Python_Project&quot;,
+    &quot;accountId&quot;: &quot;637283a4-4def-4030-a391-c88e479c1537&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;YoshiDojo&quot;,
+    &quot;repository&quot;: &quot;Team_5_Python_Project&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.8950484801512055" />
+      <entry key="MS500" value="2.2586113376503096" />
+      <entry key="S2" value="3.6622711200453826" />
+      <entry key="S5" value="4.819609313733787" />
+      <entry key="S10" value="6.856901507323226" />
+      <entry key="S30" value="14.154044281181722" />
+      <entry key="S60" value="20.124281882122933" />
+      <entry key="M2" value="24.995870762623294" />
+      <entry key="M5" value="28.881313415641046" />
+      <entry key="M10" value="30.38160193690029" />
+      <entry key="M15" value="30.90743654215478" />
+      <entry key="M30" value="31.446770511636185" />
+      <entry key="H1" value="31.722673476316682" />
+      <entry key="H2" value="32.354089607463465" />
+      <entry key="H4" value="44.886596698569136" />
+      <entry key="D1" value="333.7323368572357" />
+      <entry key="W1" value="607.9621496248297" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="2.6146503398739394E-197" />
+      <entry key="M5" value="2.3279060411745428E-79" />
+      <entry key="M10" value="4.824843998487262E-40" />
+      <entry key="M15" value="6.15232758993017E-27" />
+      <entry key="M30" value="7.928625590318048E-14" />
+      <entry key="H1" value="3.1130125047080635E-7" />
+      <entry key="H2" value="7.456997050185952E-4" />
+      <entry key="H4" value="0.04283572187891714" />
+      <entry key="D1" value="1.4535008385612775" />
+      <entry key="W1" value="2.703829011832089" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1435824838952637" />
+      <entry key="MS500" value="1.9554181955295207" />
+      <entry key="S2" value="3.523697448042129" />
+      <entry key="S5" value="4.721267574131061" />
+      <entry key="S10" value="6.744503741057854" />
+      <entry key="S30" value="14.027351867783725" />
+      <entry key="S60" value="20.021640666069985" />
+      <entry key="M2" value="24.928273942189033" />
+      <entry key="M5" value="28.84906763756357" />
+      <entry key="M10" value="30.364474042165618" />
+      <entry key="M15" value="30.895783210041852" />
+      <entry key="M30" value="31.440823496085937" />
+      <entry key="H1" value="31.719669586504875" />
+      <entry key="H2" value="32.35331291952485" />
+      <entry key="H4" value="44.92838879656902" />
+      <entry key="D1" value="335.184016275465" />
+      <entry key="W1" value="610.6654847646355" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MsbQJgQgn44eNiRTCCDZHZK7sG" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Linear and Polynomial Regression.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Loading Data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Processing Data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.loading_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.processing_data.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/graph-Laura&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Team_5_Python_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\Team_5_Python_Project\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4847e33d-f47b-462b-a328-95d7f1ea056f" name="Changes" comment="" />
+      <created>1796142205011</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796142205011</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Opens the data.">
+      <option name="closed" value="true" />
+      <created>1796272695900</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796272695900</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Now reads the csv file and returns what is in the file.">
+      <option name="closed" value="true" />
+      <created>1796305436359</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796305436359</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Better function">
+      <option name="closed" value="true" />
+      <created>1796315231328</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796315231328</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Function to organize data (float conversion, invalid value elimination, and sorting)">
+      <option name="closed" value="true" />
+      <created>1796357779021</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796357779021</updated>
+    </task>
+    <task id="LOCAL-00005" summary="No more unnecesary for loop; return message states code has been read.">
+      <option name="closed" value="true" />
+      <created>1796496945452</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796496945452</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Added comments and try/except file functionality">
+      <option name="closed" value="true" />
+      <created>1796497085518</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796497085518</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Edits to add proper functionality, changed sizes of graphs">
+      <option name="closed" value="true" />
+      <created>1796512039153</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796512039153</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Used &quot;with open&quot; instead of opening and closing the file">
+      <option name="closed" value="true" />
+      <created>1796524242686</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796524242686</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Restored removed lines, added comments">
+      <option name="closed" value="true" />
+      <created>1796526161934</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796526161934</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Added comments, try/except toggle, and tests for functionality">
+      <option name="closed" value="true" />
+      <created>1796526292850</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796526292850</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="feature/graph-Laura" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Opens the data." />
+    <MESSAGE value="Now reads the csv file and returns what is in the file." />
+    <MESSAGE value="Better function" />
+    <MESSAGE value="Function to organize data (float conversion, invalid value elimination, and sorting)" />
+    <MESSAGE value="No more unnecesary for loop; return message states code has been read." />
+    <MESSAGE value="Added comments and try/except file functionality" />
+    <MESSAGE value="Edits to add proper functionality, changed sizes of graphs" />
+    <MESSAGE value="Used &quot;with open&quot; instead of opening and closing the file" />
+    <MESSAGE value="Restored removed lines, added comments" />
+    <MESSAGE value="Added comments, try/except toggle, and tests for functionality" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added comments, try/except toggle, and tests for functionality" />
+  </component>
+</project>
