@@ -6,7 +6,7 @@ from linear_and_polynomial_regression import model_data
 from linear_and_polynomial_regression import plot_data
 
 def main():
-    filename = 'C:\\Users\\antho\\PycharmProjects\\final_project_data\\readable_data.csv'
+    filename = 'readable_data.csv'
     load_data(filename)
     depth, temp, salinity = process_data(filename)
     data = [depth, temp, salinity]

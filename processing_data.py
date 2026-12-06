@@ -2,7 +2,7 @@ import csv # Imports CSV library
 
 def process_data(filename): # Defines data processing function with filename variable
     try:
-        with open(filename, 'r') as file: # Opens the file
+        with open(filename, 'r', encoding="cp1252") as file: # Opens the file
             list_1 = [] # Creates 3 lists for each variable
             list_2 = []
             list_3 = []
@@ -27,4 +27,4 @@ def process_data(filename): # Defines data processing function with filename var
     except FileNotFoundError:
         return "The file", "does not", "exist."
 
-depth, temp, salinity = process_data('C:\\Users\\antho\\PycharmProjects\\final_project_data\\readable_data.csv') # Assigns proper variable names to list and prints them
+depth, temp, salinity = process_data('readable_data.csv') # Assigns proper variable names to list and prints them
