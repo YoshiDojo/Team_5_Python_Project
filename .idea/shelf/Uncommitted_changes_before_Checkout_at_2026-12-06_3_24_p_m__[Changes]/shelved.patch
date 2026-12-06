@@ -1,0 +1,23 @@
+Index: main.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>\r\nfrom save_results import save_results\r\n\r\n\"\"\"\r\ninport all other functions\r\n\"\"\"\r\n\r\ndef main():\r\n    filename = \"readable_data.csv\"\r\n    data = load_data(filename)\r\n    processed = process_data(data)\r\n    modeled = model_data(processed)\r\n    plot_data(modeled)\r\n    save_results(modeled, \"\")
+===================================================================
+diff --git a/main.py b/main.py
+--- a/main.py	(revision fc9bb0bb3dff5eb0b9a22636944f919ef9c62902)
++++ b/main.py	(date 1796588647619)
+@@ -2,8 +2,13 @@
+ from save_results import save_results
+ 
+ """
+-inport all other functions
++import all other functions
+ """
++
++from Linear and Polynomial Regression.py import model_data
++from Linear and Polynomial Regression.py import plot_data
++from processing_data.py import process_data
++from loading_data.py import load_data
+ 
+ def main():
+     filename = "readable_data.csv"
