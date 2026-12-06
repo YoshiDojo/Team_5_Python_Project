@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import PolynomialFeatures
 import seaborn as sns
-
+import pandas as pd
 
 def model_data(data):
     # Apply a linear regression and a polynomial regression.
@@ -38,6 +38,21 @@ def model_data(data):
 
     print("Linear Regression Model Score:", round(linear_score, 3))
     print("Polynomial Regression Model Score:", round(poly_score, 3))
+
+    # Predict the temperature at a specific salinity
+    salinity_input = pd.DataFrame({"Salinity(ppt)": [27.5]})
+    linear_prediction = linear_model.predict(salinity_input)
+
+    # Predict the temperature at a specific depth
+    depth_input = pd.DataFrame({"Depth(m)": [520]})
+    depth_input_poly = poly.transform(depth_input)
+    poly_prediction = poly_model.predict(depth_input_poly)
+
+    print("Predicted temperature at 27.5 ppt salinity:",
+          round(linear_prediction[0], 2), "°C")
+
+    print("Predicted temperature at 520 m depth:",
+          round(poly_prediction[0], 2), "°C")
 
     return linear_model, poly_model, poly
 
