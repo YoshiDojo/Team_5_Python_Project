@@ -39,11 +39,11 @@ def model_data(data):
     print("Linear Regression Model Score:", round(linear_score, 3))
     print("Polynomial Regression Model Score:", round(poly_score, 3))
 
-    # Predict the temperature at a specific salinity value
+    # Predict the temperature at a specific salinity
     salinity_input = pd.DataFrame({"Salinity(ppt)": [27.5]})
     linear_prediction = linear_model.predict(salinity_input)
 
-    # Predict the temperature at a specific depth value
+    # Predict the temperature at a specific depth
     depth_input = pd.DataFrame({"Depth(m)": [520]})
     depth_input_poly = poly.transform(depth_input)
     poly_prediction = poly_model.predict(depth_input_poly)
