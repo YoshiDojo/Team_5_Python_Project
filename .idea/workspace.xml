@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4847e33d-f47b-462b-a328-95d7f1ea056f" name="Changes" comment="Added comments, try/except toggle, and tests for functionality">
+    <list default="true" id="4847e33d-f47b-462b-a328-95d7f1ea056f" name="Changes" comment="imported remaining functions, added file name for saving function, and changed/added other lines">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linear_and_polynomial_regression.py" beforeDir="false" afterPath="$PROJECT_DIR$/linear_and_polynomial_regression.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/processing_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/processing_data.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,61 +52,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000238991553" />
-      <entry key="MS500" value="1.0824771690696264" />
-      <entry key="S2" value="1.901255875222511" />
-      <entry key="S5" value="2.4539739149037905" />
-      <entry key="S10" value="2.7053185679765015" />
-      <entry key="S30" value="3.0561735138195467" />
-      <entry key="S60" value="4.3629690578825855" />
-      <entry key="M2" value="8.297003813410461" />
-      <entry key="M5" value="22.121263740734435" />
-      <entry key="M10" value="36.83329851837708" />
-      <entry key="M15" value="44.55767737859325" />
-      <entry key="M30" value="54.40477519553323" />
-      <entry key="H1" value="60.31391288977514" />
-      <entry key="H2" value="64.01539381291079" />
-      <entry key="H4" value="77.79202499315909" />
-      <entry key="D1" value="366.8194375030259" />
-      <entry key="W1" value="642.4762621143379" />
+      <entry key="MS100" value="1.0000000000001894" />
+      <entry key="MS500" value="1.006040086160933" />
+      <entry key="S2" value="1.7436553134454067" />
+      <entry key="S5" value="3.3488453947646493" />
+      <entry key="S10" value="4.790962209794381" />
+      <entry key="S30" value="6.590024845873228" />
+      <entry key="S60" value="7.237108510542963" />
+      <entry key="M2" value="7.602541354077801" />
+      <entry key="M5" value="7.836955946832661" />
+      <entry key="M10" value="7.917782158623794" />
+      <entry key="M15" value="7.945063994272541" />
+      <entry key="M30" value="8.02784243151026" />
+      <entry key="H1" value="10.440986291587683" />
+      <entry key="H2" value="24.687401051012106" />
+      <entry key="H4" value="56.16353924318974" />
+      <entry key="D1" value="359.7990957518954" />
+      <entry key="W1" value="681.6072055933204" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="5.305170860516048E-199" />
-      <entry key="M5" value="4.8964322555254014E-80" />
-      <entry key="M10" value="2.2127911575687253E-40" />
-      <entry key="M15" value="3.658846751275784E-27" />
-      <entry key="M30" value="6.114349979011654E-14" />
-      <entry key="H1" value="2.733739053986466E-7" />
-      <entry key="H2" value="6.98798665997528E-4" />
-      <entry key="H4" value="0.04146676333938194" />
-      <entry key="D1" value="1.445653775157797" />
-      <entry key="W1" value="2.701738849064962" />
+      <entry key="MS100" value="1.2518980887647588E-54" />
+      <entry key="MS500" value="1.6577299934900868E-11" />
+      <entry key="S2" value="0.002017801538445571" />
+      <entry key="S5" value="0.08355094753919373" />
+      <entry key="S10" value="0.28905180770788086" />
+      <entry key="S30" value="0.6611884065316154" />
+      <entry key="S60" value="0.8131349251702423" />
+      <entry key="M2" value="0.9017399432043821" />
+      <entry key="M5" value="0.9594724807999019" />
+      <entry key="M10" value="0.9795266616074837" />
+      <entry key="M15" value="0.9863041057615983" />
+      <entry key="M30" value="0.9931284437380684" />
+      <entry key="H1" value="0.9965583045645442" />
+      <entry key="H2" value="0.9983754024972281" />
+      <entry key="H4" value="1.0146463130460257" />
+      <entry key="D1" value="2.2269363506539195" />
+      <entry key="W1" value="3.6391847187273836" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950251929523264" />
-      <entry key="MS500" value="1.0412240487078368" />
-      <entry key="S2" value="1.8301798254006516" />
-      <entry key="S5" value="2.4074884923535014" />
-      <entry key="S10" value="2.677845865131985" />
-      <entry key="S30" value="3.043811923334537" />
-      <entry key="S60" value="4.348609714775818" />
-      <entry key="M2" value="8.277872598491768" />
-      <entry key="M5" value="22.097566697581353" />
-      <entry key="M10" value="36.8130066068812" />
-      <entry key="M15" value="44.541197411761466" />
-      <entry key="M30" value="54.39465361592705" />
-      <entry key="H1" value="60.30828776488948" />
-      <entry key="H2" value="64.01311333514538" />
-      <entry key="H4" value="77.83168985415615" />
-      <entry key="D1" value="368.263145577637" />
-      <entry key="W1" value="645.1774882601644" />
+      <entry key="MS100" value="2.3189905467008283E-7" />
+      <entry key="MS500" value="0.05055287519022034" />
+      <entry key="S2" value="1.0329537035933887" />
+      <entry key="S5" value="2.872693463780723" />
+      <entry key="S10" value="4.672795172565377" />
+      <entry key="S30" value="7.062585981743894" />
+      <entry key="S60" value="7.946538093827537" />
+      <entry key="M2" value="8.449793272749739" />
+      <entry key="M5" value="8.77395956511097" />
+      <entry key="M10" value="8.885958481861595" />
+      <entry key="M15" value="8.923775171566772" />
+      <entry key="M30" value="9.0171573579111" />
+      <entry key="H1" value="11.435524750642585" />
+      <entry key="H2" value="25.684399615569703" />
+      <entry key="H4" value="57.17702751984419" />
+      <entry key="D1" value="362.02429864017677" />
+      <entry key="W1" value="685.2458777240353" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -348,7 +345,39 @@
       <option name="project" value="LOCAL" />
       <updated>1796526292850</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="removed final line of code">
+      <option name="closed" value="true" />
+      <created>1796591453680</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796591453680</updated>
+    </task>
+    <task id="LOCAL-00012" summary="ok">
+      <option name="closed" value="true" />
+      <created>1796591465581</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796591465581</updated>
+    </task>
+    <task id="LOCAL-00013" summary="removed the final two lines of testing code">
+      <option name="closed" value="true" />
+      <created>1796591485685</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796591485685</updated>
+    </task>
+    <task id="LOCAL-00014" summary="imported remaining functions, added file name for saving function, and changed/added other lines">
+      <option name="closed" value="true" />
+      <created>1796591547296</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796591547296</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -388,6 +417,10 @@
     <MESSAGE value="Used &quot;with open&quot; instead of opening and closing the file" />
     <MESSAGE value="Restored removed lines, added comments" />
     <MESSAGE value="Added comments, try/except toggle, and tests for functionality" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added comments, try/except toggle, and tests for functionality" />
+    <MESSAGE value="removed final line of code" />
+    <MESSAGE value="ok" />
+    <MESSAGE value="removed the final two lines of testing code" />
+    <MESSAGE value="imported remaining functions, added file name for saving function, and changed/added other lines" />
+    <option name="LAST_COMMIT_MESSAGE" value="imported remaining functions, added file name for saving function, and changed/added other lines" />
   </component>
 </project>
