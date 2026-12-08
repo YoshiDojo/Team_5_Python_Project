@@ -12,7 +12,8 @@ def main():
     depth, temp, salinity = process_data(filename)
     data = [depth, temp, salinity]
     linear_model, poly_model, poly = model_data(data)
-    plot_data(data, linear_model, poly_model, poly)
     save_results(data, "saved_results.csv")
+    plot_data(data, linear_model, poly_model, poly)
+
 
 main()
